@@ -1,5 +1,5 @@
 // 以下に必要な記述を追加せよ
-
+//test
 import java.util.*;
 
 public class PQDijkstra extends Dijkstra {
