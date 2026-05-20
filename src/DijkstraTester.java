@@ -10,6 +10,7 @@ public class DijkstraTester {
         int n = g.getNodes().size();
 
         //最短経路木の表示
+        //test
         System.out.println("start最短経路木（ノードごとの親ノード番号）");
         for (int start = 0; start < n; start++) {
             int[] parent = g.doDijkstra(start);
